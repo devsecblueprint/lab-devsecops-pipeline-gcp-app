@@ -2,7 +2,7 @@
 anyio==4.6.2.post1
 astroid==4.0.2
 black==26.10.1
-certifi==2024.8.30
+certifi==2026.10.18
 click==8.1.7
 colorama==0.4.6
 coverage==7.6.8
